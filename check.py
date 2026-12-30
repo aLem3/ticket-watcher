@@ -10,7 +10,9 @@ BOT_TOKEN = os.environ["BOT_TOKEN"]
 CHAT_ID = os.environ["CHAT_ID"]
 
 def send_telegram(text):
-    api_url = "https://telegram.org" + BOT_TOKEN + "/sendMessage"
+    api_url = "https://api." + "telegram.org/bot" + BOT_TOKEN + "/sendMessage"
+    api_url = "https://api." + "telegram.org/bot" + BOT_TOKEN + "/sendMessage"
+
     requests.post(api_url, data={"chat_id": CHAT_ID, "text": text})
 
 def main():
