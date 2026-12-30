@@ -2,9 +2,9 @@ import os
 import requests
 from playwright.sync_api import sync_playwright
 
-URL = "https://yandex.ru"
-BOT_TOKEN = os.environ["BOT_TOKEN"]
-CHAT_ID = os.environ["CHAT_ID"]
+URL = "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-7661%4066679446?clientKey=990fbf76-01d9-4c27-8bb1-ad38449a2813&widgetName=w2"
+BOT_TOKEN = os.environ["9126313991:AAG3sEc5EifskwonQ-fg2Z7IZ4UNLDFO8DI"]
+CHAT_ID = os.environ["394463270"]
 
 def send_telegram(text):
     api_url = f"https://telegram.org{BOT_TOKEN}/sendMessage"
