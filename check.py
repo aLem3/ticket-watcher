@@ -23,7 +23,7 @@ def main():
         content = page.inner_text("body")
         browser.close()
 
-        if "Билеты проданы" in content and len(content.strip()) > 20:
+        if "Билеты проданы" not in content and len(content.strip()) > 20:
             send_telegram(f"🚨 ПОЯВИЛИСЬ БИЛЕТЫ / ОТКРЫЛАСЬ РЕГИСТРАЦИЯ!\n\nСрочно переходи:\n{URL}")
             print("Уведомление отправлено!")
         else:
